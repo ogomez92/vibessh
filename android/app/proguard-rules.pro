@@ -1,0 +1,11 @@
+# SSHJ and BouncyCastle resolve algorithms reflectively by name.
+-keep class net.schmizz.** { *; }
+-keep class com.hierynomus.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keep class com.termux.terminal.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn net.schmizz.**
+-dontwarn com.hierynomus.**
+-dontwarn org.slf4j.**
+-dontwarn javax.naming.**
+-dontwarn sun.security.**
